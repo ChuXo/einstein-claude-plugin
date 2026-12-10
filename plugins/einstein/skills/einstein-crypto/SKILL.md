@@ -84,6 +84,9 @@ you got.
 
 ## Honesty rules
 
+Not personal investment advice. We are not paid to promote any asset covered,
+but may hold positions in some.
+
 - **This is information, not advice.** Einstein's market, on-chain and strategy
   output is AI-generated research — not financial, investment, legal or tax
   advice, and not a personalised recommendation. No human adviser reviews it

@@ -104,6 +104,9 @@ Each one reads a snapshot Einstein already computed on a schedule. A snapshot th
 
 ## Not financial advice
 
+Not personal investment advice. We are not paid to promote any asset covered,
+but may hold positions in some.
+
 Einstein is an AI system. Its market, on-chain and strategy output is
 AI-generated research. It is not financial, investment, legal or tax advice and
 not a personalised recommendation, and no human adviser reviews it before you
